@@ -1,0 +1,10 @@
+{
+  "profiles": {
+    "SdrBrightnessApp (Package)": {
+      "commandName": "MsixPackage"
+    },
+    "SdrBrightnessApp (Unpackaged)": {
+      "commandName": "Project"
+    }
+  }
+}
